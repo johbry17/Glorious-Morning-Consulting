@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" role="img" aria-label="Glorious Morning Consulting emblem">
+  <!-- Sun rays (gold) radiating from top-right of globe -->
+  <g stroke="#C49232" stroke-width="1.8" stroke-linecap="round">
+    <line x1="46" y1="6"  x2="53" y2="2"/>
+    <line x1="51" y1="11" x2="58" y2="10"/>
+    <line x1="51" y1="17" x2="59" y2="18"/>
+    <line x1="47" y1="22" x2="54" y2="27"/>
+  </g>
+
+  <!-- Globe circle -->
+  <circle cx="30" cy="22" r="18" fill="none" stroke="#0F2436" stroke-width="2"/>
+
+  <!-- Equator line -->
+  <line x1="12" y1="22" x2="48" y2="22" stroke="#0F2436" stroke-width="1" opacity="0.65"/>
+  <!-- Central meridian -->
+  <line x1="30" y1="4"  x2="30" y2="40" stroke="#0F2436" stroke-width="1" opacity="0.65"/>
+
+  <!-- Curved longitude lines -->
+  <path d="M30,4 Q17,22 30,40" fill="none" stroke="#0F2436" stroke-width="0.9" opacity="0.55"/>
+  <path d="M30,4 Q43,22 30,40" fill="none" stroke="#0F2436" stroke-width="0.9" opacity="0.55"/>
+
+  <!-- Latitude curves -->
+  <path d="M14,15 Q30,10 46,15" fill="none" stroke="#0F2436" stroke-width="0.8" opacity="0.5"/>
+  <path d="M14,29 Q30,34 46,29" fill="none" stroke="#0F2436" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Book spines stacked below globe (navy outlines, gold accent) -->
+  <rect x="13" y="43" width="38" height="6"  rx="1" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+  <rect x="9"  y="50" width="46" height="7"  rx="1" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+  <rect x="5"  y="58" width="54" height="8"  rx="1" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+
+  <!-- Gold spine accent on middle book -->
+  <line x1="9" y1="53.5" x2="55" y2="53.5" stroke="#C49232" stroke-width="0.6" opacity="0.7"/>
+</svg>

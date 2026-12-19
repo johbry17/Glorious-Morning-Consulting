@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prototype C — The Curious Cabinet — Glorious Morning Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&family=Inter:wght@400;500;600&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation: cream bg, italic brand, gold bottom rule -->
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand" aria-label="Glorious Morning Consulting — Home">
+        <span class="brand-full">Glorious Morning Consulting</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" role="list">
+        <li><a href="#">Investigations</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- Hero: asymmetric, songbirds illustration RIGHT, text LEFT -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+
+        <div class="hero-content">
+          <div class="hero-rule-top" aria-hidden="true"></div>
+          <span class="hero-label">An Independent Research Practice</span>
+          <h1 id="hero-heading">Making the<br>Complicated<br>Legible</h1>
+          <p class="lead" style="margin-top: 1.25rem;">Data analysis, research, and visualization for organizations that need to understand a complicated world — not just see more of it.</p>
+          <div class="hero-rule-bottom" aria-hidden="true"></div>
+          <div class="btn-group">
+            <a href="#" class="arrow-link">Explore the work →</a>
+            <a href="#" class="arrow-link" style="color: var(--muted);">About the practice →</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img class="hero-image"
+               src="../assets/images/globe-songbirds.png"
+               alt="">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Double-rule ornament -->
+    <div class="ornament-band" aria-hidden="true">
+      <span class="ornament-star">✦</span>
+    </div>
+
+    <!-- Services: numbered definition style -->
+    <section class="services-section section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">The Practice Offers</span>
+          <h2 id="services-heading">Three modes of inquiry</h2>
+        </div>
+        <div class="services-list">
+          <div class="service-definition">
+            <div class="service-roman" aria-hidden="true">I.</div>
+            <div class="service-body">
+              <h3>Data Analysis &amp; Visualization</h3>
+              <p>Every dataset carries more information than a table can show. Useful analysis asks uncomfortable questions of itself — whether the data is representative, whether the measurement captures what it claims to measure, whether a different set of choices would change the conclusion. We document those questions alongside the findings.</p>
+              <a href="#" class="arrow-link">Learn more →</a>
+            </div>
+          </div>
+          <div class="service-definition">
+            <div class="service-roman" aria-hidden="true">II.</div>
+            <div class="service-body">
+              <h3>Research &amp; Evidence Synthesis</h3>
+              <p>To understand what a finding means, you need to know what else has been studied and where the gaps lie. We gather, evaluate, and synthesize research from wherever the relevant evidence actually lives — and present conclusions that are honest about uncertainty and disagreement.</p>
+              <a href="#" class="arrow-link">Learn more →</a>
+            </div>
+          </div>
+          <div class="service-definition">
+            <div class="service-roman" aria-hidden="true">III.</div>
+            <div class="service-body">
+              <h3>Geospatial &amp; Place-Based Analysis</h3>
+              <p>Geography shapes almost every policy and environmental question. We apply GIS methods and spatial analysis to questions where place, distribution, and geographic context are part of the answer, not just the backdrop.</p>
+              <a href="#" class="arrow-link">Learn more →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Investigations: featured + 2-grid -->
+    <section class="work-section section" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Selected Investigations</span>
+          <h2 id="work-heading">The work speaks for itself</h2>
+        </div>
+
+        <article class="work-featured">
+          <div class="feat-img">
+            <img src="../../temp/Glorious-Morning-Next/resources/thumbnails/trade-winds-thumb.webp"
+                 alt="Multiple indexed line charts comparing USVI tourism recovery indicators through 2024"
+                 loading="lazy">
+          </div>
+          <div class="feat-body">
+            <span class="dateline">ST. THOMAS, U.S. VIRGIN ISLANDS · 2024</span>
+            <h3>Trade Winds &amp; Headwinds</h3>
+            <p class="subtitle">Twenty-Five Years of Tourism and Economic Change in the U.S. Virgin Islands</p>
+            <p>By 2024, air arrivals exceeded their pre-hurricane baseline by 12%. Hotel inventory remained at 82%. Employment stood at 84%. Real visitor expenditure — adjusted for inflation — was approximately 75% of its 2016 level.</p>
+            <ul class="feat-findings">
+              <li>97% — Total visitor arrivals vs. 2016</li>
+              <li>82% — Hotel room inventory vs. 2016</li>
+              <li>75% — Approximate real expenditure vs. 2016</li>
+            </ul>
+            <div class="btn-group">
+              <a href="#" class="btn btn-primary">Case Study →</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="work-grid-2">
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="../../temp/Glorious-Morning-Next/resources/thumbnails/tico-nomics-thumb.webp"
+                   alt="IBRD commitments to Costa Rica from 1980 to 2025" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p class="project-dateline">SAN JOSÉ, COSTA RICA · 2026</p>
+              <h3>Tico-nomics</h3>
+              <span class="subtitle">45 years of World Bank Group financing and an evolving relationship.</span>
+              <p>Twelve projects approved since 2020 account for 58% of all IBRD principal in the 45-year record.</p>
+              <div class="project-tags"><span class="tag">Development</span><span class="tag">Finance</span><span class="tag">Policy</span></div>
+              <div class="project-links"><a href="#">Case study →</a><a href="#">Full study ↗</a></div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img src="../../temp/Glorious-Morning-Next/resources/thumbnails/floodlines-thumb.webp"
+                   alt="Vermont flood risk and FEMA funding map" loading="lazy">
+            </div>
+            <div class="project-body">
+              <p class="project-dateline">BURLINGTON, VERMONT · 2025</p>
+              <h3>Floodlines</h3>
+              <span class="subtitle">Flood risk, vulnerability, and federal hazard-mitigation funding.</span>
+              <p>A geospatial analysis of whether FEMA dollars reach the Vermont communities that face the greatest flood risk.</p>
+              <div class="project-tags"><span class="tag">Geospatial</span><span class="tag">Climate</span><span class="tag">Policy</span></div>
+              <div class="project-links"><a href="#">Case study →</a><a href="#">Live project ↗</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy section -->
+    <section class="philosophy-section section" aria-labelledby="philosophy-heading">
+      <div class="container">
+        <div class="philosophy-inner">
+          <div class="philosophy-frame">
+            <h2 id="philosophy-heading">On doing this work</h2>
+            <p>The practice is built on the belief that analytical rigor and subject-matter understanding are not separate qualities — they are mutually dependent. Knowing the USVI's economic history changes how you interpret its recovery data. Knowing the regulatory history of Costa Rica's relationship with the World Bank changes how you read a 45-year lending record.</p>
+            <p>Context isn't decoration. It's part of the method.</p>
+            <p class="eb-white">"I arise in the morning torn between a desire to improve the world and a desire to enjoy it. This makes it hard to plan the day." — E.B. White</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Have a question worth investigating?</h2>
+        <p>Describe what you are trying to understand. That is where we start.</p>
+        <a href="#" class="btn btn-primary">Begin an Inquiry</a>
+        <span class="cta-afternoons">Afternoons, by appointment. All inquiries shall receive due consideration.</span>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-brand-name">Glorious Morning Consulting</p>
+        <p class="footer-tagline">Data · Research · Visualization</p>
+        <p class="footer-desc">Independent analytical practice.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h4 class="footer-heading">Navigate</h4>
+        <ul role="list">
+          <li><a href="#">Investigations</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact">
+        <h4 class="footer-heading">Contact</h4>
+        <p><a href="#">bryan.johns@informedwanderer.com</a></p>
+        <p><a href="#">informedwanderer.com</a></p>
+        <p><a href="#">github.com/johbry17</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span class="footer-motto">Independent by nature. Analytical by profession. Glorious by aspiration.</span>
+        <span class="footer-copy">&copy; 2026 Glorious Morning Consulting</span>
+        <span class="footer-afternoons">Consultations available in the afternoon, by appointment.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const links  = document.querySelector('.nav-links');
+    if (toggle && links) {
+      toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('nav-open');
+        toggle.setAttribute('aria-expanded', open);
+      });
+    }
+  </script>
+</body>
+</html>

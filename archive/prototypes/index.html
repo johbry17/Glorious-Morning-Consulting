@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homepage Prototypes — Glorious Morning Consulting</title>
+  <meta name="description" content="Three homepage design directions for Glorious Morning Consulting: Restrained Editorial, First Light Synthesis, and The Curious Cabinet.">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&family=Inter:wght@400;500;600&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0F2436; --gold: #C49232; --terra: #9B3020; --parchment: #F5F0E6;
+      --cream: #EAE4D4; --muted: #58534A; --rule: #D4C9B0; --ink: #1A1510;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Source Serif 4', Georgia, serif; background: var(--parchment); color: var(--ink); -webkit-font-smoothing: antialiased; line-height: 1.7; }
+
+    .site-header { background: var(--navy); padding: 2.5rem 0; text-align: center; }
+    .site-header h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--parchment); margin-bottom: 0.5rem; }
+    .site-header p  { font-family: 'Inter', sans-serif; font-size: 0.82rem; color: rgba(245,240,230,0.6); letter-spacing: 0.08em; text-transform: uppercase; }
+
+    .container { max-width: 1100px; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+
+    main { padding-block: 4rem; }
+
+    .intro { max-width: 680px; margin-inline: auto; text-align: center; margin-bottom: 4rem; }
+    .intro p { font-size: 1.05rem; color: var(--muted); line-height: 1.75; }
+
+    .proto-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+
+    .proto-card { background: #FFFFFF; border: 1px solid var(--rule); display: flex; flex-direction: column; }
+    .proto-card-header { padding: 1.75rem 1.75rem 0; border-top: 4px solid var(--navy); }
+    .proto-card-header.--gold  { border-top-color: var(--gold); }
+    .proto-card-header.--terra { border-top-color: var(--terra); }
+
+    .proto-label { font-family: 'DM Mono', monospace; font-size: 0.65rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; display: block; margin-bottom: 0.5rem; }
+    .proto-card h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 1.5rem; color: var(--navy); margin-bottom: 0; line-height: 1.2; }
+
+    .proto-card-body { padding: 1.25rem 1.75rem; flex: 1; }
+    .proto-card-body p { font-size: 0.93rem; color: var(--muted); line-height: 1.65; margin-bottom: 0.75rem; }
+    .proto-card-body p:last-child { margin-bottom: 0; }
+
+    .proto-card-features { padding: 0 1.75rem 1.25rem; }
+    .proto-card-features ul { list-style: none; border-top: 1px solid var(--rule); padding-top: 1rem; }
+    .proto-card-features li { font-family: 'Inter', sans-serif; font-size: 0.78rem; color: var(--muted); padding: 0.3rem 0 0.3rem 1rem; position: relative; border-bottom: 1px solid rgba(212,201,176,0.4); }
+    .proto-card-features li:last-child { border-bottom: none; }
+    .proto-card-features li::before { content: '—'; position: absolute; left: 0; color: var(--gold); }
+
+    .proto-card-footer { padding: 1.25rem 1.75rem 1.75rem; border-top: 1px solid var(--rule); background: var(--parchment); }
+    .proto-link { display: inline-flex; align-items: center; gap: 0.3rem; font-family: 'Inter', sans-serif; font-weight: 600; font-size: 0.82rem; color: var(--navy); text-decoration: none; letter-spacing: 0.02em; transition: gap 0.15s ease; }
+    .proto-link:hover { gap: 0.55rem; color: var(--terra); }
+    .proto-link--recommended { color: var(--terra); }
+    .proto-link--recommended:hover { color: var(--navy); }
+
+    .recommended-badge { display: inline-block; font-family: 'Inter', sans-serif; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; padding: 0.2rem 0.6rem; background: rgba(155,48,32,0.1); color: var(--terra); border: 1px solid rgba(155,48,32,0.25); margin-bottom: 1rem; }
+
+    .ornament { display: flex; align-items: center; gap: 1rem; margin-block: 3rem; color: var(--rule); }
+    .ornament::before, .ornament::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+    .ornament-mark { font-family: 'Source Serif 4', serif; font-size: 1rem; color: var(--gold); flex-shrink: 0; }
+
+    .note { text-align: center; max-width: 600px; margin-inline: auto; }
+    .note p { font-family: 'Source Serif 4', Georgia, serif; font-style: italic; font-size: 0.95rem; color: var(--muted); }
+
+    footer { background: var(--navy); padding: 1.5rem 0; text-align: center; }
+    footer p { font-family: 'Inter', sans-serif; font-size: 0.75rem; color: rgba(245,240,230,0.4); }
+
+    @media (max-width: 768px) {
+      .proto-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 1024px) {
+      .proto-grid { grid-template-columns: 1fr 1fr; }
+      .proto-grid .proto-card:last-child { grid-column: 1 / -1; max-width: 540px; margin-inline: auto; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <h1>Homepage Prototypes</h1>
+    <p>Glorious Morning Consulting · Three Design Directions</p>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <div class="intro">
+      <p>Three distinct homepage directions for Glorious Morning Consulting, each with its own visual character and design philosophy. Each prototype is self-contained with its own HTML and CSS — open one to experience it in full.</p>
+    </div>
+
+    <div class="proto-grid">
+
+      <!-- Prototype A -->
+      <article class="proto-card">
+        <div class="proto-card-header">
+          <span class="proto-label">Prototype A</span>
+          <h2>Restrained Editorial</h2>
+        </div>
+        <div class="proto-card-body">
+          <p>Clean, contemporary, minimal. The feel of a modern academic press or policy research organization. Almost no decorative flourishes. White and near-white backgrounds with gold accents only.</p>
+          <p>The illustration appears in a plain circle — no gold ring, no shadow. The typography is spare. The design relies entirely on structure and proportion.</p>
+        </div>
+        <div class="proto-card-features">
+          <ul>
+            <li>White and off-white backgrounds throughout</li>
+            <li>Cormorant Garamond + Source Serif 4 + Inter only</li>
+            <li>Thin 2px gold top border on service cards</li>
+            <li>Simple circle, no medallion treatment</li>
+            <li>Minimal decoration, strong grid</li>
+          </ul>
+        </div>
+        <div class="proto-card-footer">
+          <a href="prototype-a/index.html" class="proto-link">View Prototype A →</a>
+        </div>
+      </article>
+
+      <!-- Prototype B (Recommended) -->
+      <article class="proto-card">
+        <div class="proto-card-header --gold">
+          <span class="recommended-badge">Recommended Direction</span>
+          <span class="proto-label">Prototype B</span>
+          <h2>First Light</h2>
+        </div>
+        <div class="proto-card-body">
+          <p>Warm editorial, parchment backgrounds, and the full four-font system. Natural history character. This is the recommended direction for the full consulting site — it balances warmth and credibility.</p>
+          <p>The globe-sunburst illustration sits in a medallion: circular, gold-ringed, slightly elevated. The DM Mono eyebrow and datelines add a distinctive typographic texture.</p>
+        </div>
+        <div class="proto-card-features">
+          <ul>
+            <li>Parchment and paper backgrounds</li>
+            <li>Full four-font system including DM Mono</li>
+            <li>Globe medallion with gold ring and shadow</li>
+            <li>3px gold top border on service cards with translucent numbers</li>
+            <li>Navy about-teaser with pull-quote in gold</li>
+          </ul>
+        </div>
+        <div class="proto-card-footer">
+          <a href="prototype-b/index.html" class="proto-link proto-link--recommended">View Prototype B →</a>
+        </div>
+      </article>
+
+      <!-- Prototype C -->
+      <article class="proto-card">
+        <div class="proto-card-header --terra">
+          <span class="proto-label">Prototype C</span>
+          <h2>The Curious Cabinet</h2>
+        </div>
+        <div class="proto-card-body">
+          <p>More expressive and unconventional. The globe-with-songbirds illustration is the visual anchor of an asymmetric hero. Large italic Cormorant Garamond headlines. Cabinet of curiosities energy.</p>
+          <p>Services use a numbered definition-list format instead of cards. The philosophy section introduces the E.B. White quote. The nav brand is a single elegant italic line.</p>
+        </div>
+        <div class="proto-card-features">
+          <ul>
+            <li>Cream nav with 2px gold bottom border</li>
+            <li>Asymmetric hero: 45/55 split, image overflows top</li>
+            <li>Roman numeral definition-list services</li>
+            <li>Philosophy section with double-rule border</li>
+            <li>Navy CTA with large italic sub-headline</li>
+          </ul>
+        </div>
+        <div class="proto-card-footer">
+          <a href="prototype-c/index.html" class="proto-link">View Prototype C →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="ornament">
+      <span class="ornament-mark" aria-hidden="true">✦</span>
+    </div>
+
+    <div class="note">
+      <p>Prototype B is recommended as the foundation for the full consulting website. Each prototype is self-contained and uses actual illustration assets. The thumbnails used in the main site are in <code>../assets/images/</code>.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Glorious Morning Consulting · Design Prototypes · © 2026</p>
+  </div>
+</footer>
+
+</body>
+</html>
