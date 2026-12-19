@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floodlines — Glorious Morning Consulting</title>
+  <meta name="description" content="An independent analysis of flood risk, social vulnerability, and FEMA hazard-mitigation funding across Vermont's 250+ towns. Risk is not equally distributed. Neither is the money to address it.">
+  <meta name="theme-color" content="#1A1510">
+  <link rel="icon" type="image/svg+xml" href="../favicon-curious.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&family=Inter:wght@400;500;600&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/curious.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- Masthead -->
+<div class="site-masthead">
+  <div class="masthead-rule-top" aria-hidden="true"></div>
+  <div class="container masthead-inner">
+    <a href="../index.html" class="masthead-brand" aria-label="Glorious Morning Consulting — Home">
+      <svg class="masthead-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none" aria-hidden="true">
+        <path d="M38,10 Q44,8 46,12 Q48,15 45,18 Q42,20 38,19 Q34,18 33,14 Q33,11 38,10 Z" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.2"/>
+        <path d="M37,14 Q40,16 42,18 Q39,19 36,18 Q35,16 37,14 Z" fill="#B8882A" opacity="0.85"/>
+        <circle cx="30" cy="38" r="17" stroke="#0F2436" stroke-width="2"/>
+        <line x1="13" y1="38" x2="47" y2="38" stroke="#0F2436" stroke-width="1" opacity="0.6"/>
+        <line x1="30" y1="21" x2="30" y2="55" stroke="#0F2436" stroke-width="1" opacity="0.6"/>
+        <line x1="30" y1="55" x2="30" y2="59" stroke="#0F2436" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="24" y1="59" x2="36" y2="59" stroke="#0F2436" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="14" y="61" width="32" height="5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+        <rect x="10" y="67" width="40" height="5.5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+        <line x1="10" y1="69.5" x2="50" y2="69.5" stroke="#B8882A" stroke-width="0.7" opacity="0.75"/>
+        <rect x="6" y="73.5" width="52" height="6" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+      </svg>
+      <div class="masthead-titles">
+        <span class="masthead-name">GLORIOUS MORNING</span>
+        <span class="masthead-name">CONSULTING</span>
+      </div>
+    </a>
+    <p class="masthead-sub">Independent Research · Data Analysis · Visualization</p>
+    <nav class="masthead-nav">
+      <a href="../investigations.html" aria-current="page">Investigations</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="../services.html">Services</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="../about.html">About</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="masthead-rule-bottom" aria-hidden="true"></div>
+</div>
+
+<nav class="site-nav" aria-label="Site navigation">
+  <div class="container nav-inner">
+    <a href="../index.html" class="nav-mark-link" aria-label="Home">
+      <svg class="nav-mark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none" aria-hidden="true"><path d="M38,10 Q44,8 46,12 Q48,15 45,18 Q42,20 38,19 Q34,18 33,14 Q33,11 38,10 Z" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.2"/><path d="M37,14 Q40,16 42,18 Q39,19 36,18 Q35,16 37,14 Z" fill="#B8882A" opacity="0.85"/><circle cx="30" cy="38" r="17" stroke="#0F2436" stroke-width="2"/><rect x="14" y="61" width="32" height="5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/><rect x="10" y="67" width="40" height="5.5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/><line x1="10" y1="69.5" x2="50" y2="69.5" stroke="#B8882A" stroke-width="0.7" opacity="0.75"/><rect x="6" y="73.5" width="52" height="6" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/></svg>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links-fl" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links-fl" role="list">
+      <li><a href="../investigations.html" aria-current="page">Investigations</a></li>
+      <li><a href="../services.html">Services</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- Investigation hero -->
+  <header class="cs-hero">
+    <div class="container">
+      <p class="cs-breadcrumb"><a href="../investigations.html">Investigations</a> / Floodlines</p>
+      <div class="specimen-labels">
+        <span class="specimen-label">Geospatial</span>
+        <span class="specimen-label">Environmental Policy</span>
+        <span class="specimen-label">Climate Risk</span>
+        <span class="specimen-label">Social Vulnerability</span>
+      </div>
+      <span class="dateline-mono">Burlington, Vermont · 2026</span>
+      <h1>Floodlines</h1>
+      <p class="cs-subtitle">An Independent Analysis of Flood Risk, Social Vulnerability, and Federal Hazard-Mitigation Funding in Vermont</p>
+
+      <!-- Dashboard plate preview -->
+      <div class="dashboard-plate">
+        <div class="dashboard-preview">
+          <img src="../resources/thumbnails/floodlines-thumb.webp"
+               alt="Quadrant choropleth map of Vermont towns showing flood risk and FEMA funding alignment categories: underserved, historically invested, aligned, low priority, and no recorded investment"
+               width="1200" height="675" loading="eager">
+          <div class="dashboard-overlay">
+            <a href="https://johbry17.github.io/Floodlines/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Explore the Live Dashboard ↗
+            </a>
+          </div>
+        </div>
+        <p class="plate-caption-sm">Interactive dashboard · Narrative guided tour · 250+ Vermont towns · Multiple risk models</p>
+      </div>
+
+      <div class="cs-links-row">
+        <a href="https://johbry17.github.io/Floodlines/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Live Dashboard ↗</a>
+        <a href="https://johbry17.github.io/Floodlines/article.html" class="btn btn-outline" target="_blank" rel="noopener noreferrer">Analysis Article ↗</a>
+        <a href="https://github.com/johbry17/Floodlines" class="arrow-link" target="_blank" rel="noopener noreferrer">GitHub →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Thesis statement -->
+  <div class="cs-thesis section--navy">
+    <div class="container">
+      <blockquote class="pull-quote">
+        "Risk is not equally distributed.<br>Neither is the money to address it."
+      </blockquote>
+    </div>
+  </div>
+
+  <!-- Key findings -->
+  <section class="section section--parchment" aria-labelledby="fl-findings-heading">
+    <div class="container">
+      <span class="eyebrow">Key Findings</span>
+      <h2 id="fl-findings-heading" class="visually-hidden">Key Findings</h2>
+      <div class="cs-findings">
+        <div class="cs-finding">
+          <span class="cs-finding-num" aria-hidden="true">01</span>
+          <p><strong>52% of Vermont municipalities have never received FEMA Hazard Mitigation Assistance funding.</strong> Many rank among the state's highest-need communities on both flood-risk and social-vulnerability measures.</p>
+        </div>
+        <div class="cs-finding">
+          <span class="cs-finding-num" aria-hidden="true">02</span>
+          <p><strong>Funding shows only weak alignment with forward-looking risk and need</strong> — Spearman correlation of 0.10–0.30 across three model specifications and 20+ sensitivity tests.</p>
+        </div>
+        <div class="cs-finding">
+          <span class="cs-finding-num" aria-hidden="true">03</span>
+          <p><strong>Past insured losses are a far stronger predictor of funding</strong> (Spearman ~0.55 for NFIP claims vs. HMA funding). The system reacts to past events rather than anticipating future risk.</p>
+        </div>
+        <div class="cs-finding">
+          <span class="cs-finding-num" aria-hidden="true">04</span>
+          <p><strong>The finding is robust to model choice.</strong> Sensitivity analysis across 20+ specifications, two normalization methods, and variable permutations consistently yields the same result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main case study content -->
+  <article class="section section--paper">
+    <div class="container container--narrow">
+
+      <section class="cs-section" aria-labelledby="fl-question">
+        <h2 id="fl-question">The Question</h2>
+        <p>More than half of Vermont municipalities have never received federal hazard-mitigation funding. Many rank among the state's highest-need communities on both flood-risk and social-vulnerability measures. The question is not whether this funding is poorly targeted — it is <em>why</em>, and what that reveals about how the system actually works.</p>
+        <p>The analysis begins with a simple observation: Vermont has experienced repeated, severe flood events — Hurricane Irene in 2011 and historic flooding in 2023. Federal mitigation programs exist to reduce future disaster damage. Yet funding has not flowed evenly, and the gap between modeled risk and recorded investment is striking.</p>
+      </section>
+
+      <section class="cs-section" aria-labelledby="fl-why">
+        <h2 id="fl-why">Why It Matters</h2>
+        <p>Two forces shape the geography of protection. <em>Measurement</em> determines which communities appear on a priority list. <em>Institutions</em> determine which towns on that list actually receive funding. The dominant federal mitigation program — the Hazard Mitigation Grant Program — is formally activated by presidential disaster declarations. The result is a system oriented around institutional memory rather than prospective risk.</p>
+        <p>Communities that have previously participated in mitigation programs or experienced major declared disasters may have navigational advantages not captured by any risk index. This analysis builds a transparent framework to measure the gap between forward-looking need and backward-looking investment across Vermont's 250+ towns.</p>
+      </section>
+
+      <section class="cs-section" aria-labelledby="fl-approach">
+        <h2 id="fl-approach">Data and Approach</h2>
+        <p>The analysis integrates six federal and state data sources into a reproducible framework. Each Vermont town is assigned a need index combining flood risk and social vulnerability, then compared against its recorded FEMA hazard-mitigation funding.</p>
+        <p>The need index has two components: flood risk (expected annual loss from inland flooding, using FEMA's National Risk Index) and social vulnerability (a composite of poverty, elderly population share, and vehicle access from the ACS). Both components are converted to percentile ranks. The gap between need and funding is the central measure.</p>
+
+        <aside class="cs-specimen-box">
+          <h4>Data &amp; Methodology</h4>
+          <p>Sources: FEMA National Risk Index · FEMA Hazard Mitigation Assistance (OpenFEMA) · NFIP Redacted Claims (OpenFEMA) · Vermont ANR River Corridors · ACS Demographics (Census) · TIGER/Line Town Boundaries</p>
+          <p>Analysis: Rank-based normalization · Log-transform on right-skewed funding · Three risk models (EAL, EAL per capita, FEMA NRI) · 20+ sensitivity tests including LOVO · Spatial autocorrelation (Moran's I) · Logistic regression (AUC ~0.70) · OLS regression (R² ≈ 0)</p>
+          <p>Tools: Python · GeoPandas · Leaflet.js · D3.js · scikit-learn · Shepherd.js · Pandas · NumPy</p>
+        </aside>
+      </section>
+
+      <section class="cs-section" aria-labelledby="fl-selected-findings">
+        <h2 id="fl-selected-findings">Selected Findings</h2>
+        <div class="cs-finding-cards">
+          <div class="cs-finding-card">
+            <p><strong>The funding pattern is reactive, not proactive.</strong> Past NFIP insurance claims predict HMA funding (Spearman ~0.55) far better than forward-looking risk measures (0.10–0.30). The system is better designed to find communities that have already suffered than those that will.</p>
+          </div>
+          <div class="cs-finding-card">
+            <p><strong>Measurement choices reshape the geography of need.</strong> Switching between total-risk, per-capita-risk, and FEMA NRI models produces meaningfully different maps of which communities appear most exposed — and different answers to the question of who needs protection.</p>
+          </div>
+          <div class="cs-finding-card">
+            <p><strong>Whether a town receives any funding is moderately predictable; how much is not.</strong> Logistic regression achieves AUC ~0.70 for predicting whether a town has received any HMA funding; OLS regression for predicting funding amounts explains nearly zero variance (R² ≈ 0). The binary access question is different from the allocation question.</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </article>
+
+  <!-- Dashboard and guided tour -->
+  <section class="cs-dashboard-section" aria-labelledby="fl-dashboard">
+    <div class="container">
+      <h2 id="fl-dashboard">The Dashboard and Guided Tour</h2>
+      <p>The interactive dashboard allows users to compare need and funding across all Vermont towns, switch between three risk model specifications, examine individual town statistics in a snapshot panel, and view the statewide scatter plot of need vs. funding. A narrative guided tour — built using Shepherd.js — walks users through the central finding, introducing the maps, metrics, and methodology in context.</p>
+      <p>The dashboard is the primary deliverable. It makes the analysis accessible to a non-technical audience while preserving the methodological options (model switching, relative vs. absolute views) that allow more sophisticated users to probe the results.</p>
+      <div class="cs-dashboard-cta">
+        <a href="https://johbry17.github.io/Floodlines/" class="btn btn-gold" target="_blank" rel="noopener noreferrer">Explore the Live Dashboard ↗</a>
+        <a href="https://johbry17.github.io/Floodlines/article.html" class="arrow-link arrow-link--parchment" target="_blank" rel="noopener noreferrer">Read "The Geography of Institutional Memory" ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- What it demonstrates -->
+  <section class="section section--paper" aria-labelledby="fl-demonstrates">
+    <div class="container container--narrow">
+      <h2 id="fl-demonstrates">What This Work Demonstrates</h2>
+      <ul class="cs-demonstrates">
+        <li>Geospatial data engineering: integrating and preprocessing GIS, demographic, and administrative datasets at municipal scale across six federal and state sources</li>
+        <li>Index construction and sensitivity analysis: building a transparent, defensible composite measure tested across 20+ model specifications and two normalization methods</li>
+        <li>Environmental risk and policy analysis: understanding FEMA's program structure — HMGP, BRIC, FMA — disaster declaration triggers, benefit-cost analysis requirements, and administrative capacity dynamics</li>
+        <li>Interactive data storytelling: dashboard design with Shepherd-guided narrative tour, model switching, choropleth mapping, scatter plot, and town-level detail panel</li>
+        <li>Statistical rigor with honest limitations: logistic regression, OLS regression, Moran's I spatial autocorrelation, and explicit documentation of what the analysis can and cannot establish</li>
+        <li>Reproducible research: documented ETL pipeline, methodology, and limitations; all source code publicly available</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <div class="cs-closing">
+    <p>Working on a question about environmental risk, public investment, or place-based equity? <a href="../contact.html">Get in touch →</a></p>
+  </div>
+
+</main>
+
+<footer class="site-footer" aria-label="Site footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-brand-name">Glorious Morning Consulting</p>
+      <p class="footer-brand-tagline">Data · Research · Visualization</p>
+      <p class="footer-brand-desc">Independent analytical practice, Washington, D.C.</p>
+    </div>
+    <nav class="footer-nav"><h4 class="footer-heading">Navigate</h4>
+      <ul role="list"><li><a href="../investigations.html">Investigations</a></li><li><a href="../services.html">Services</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li></ul>
+    </nav>
+    <div class="footer-contact"><h4 class="footer-heading">Contact</h4>
+      <ul role="list"><li><a href="mailto:bryan.johns@informedwanderer.com">bryan.johns@informedwanderer.com</a></li><li><a href="https://informedwanderer.com" target="_blank" rel="noopener noreferrer">informedwanderer.com</a></li><li><a href="https://github.com/johbry17" target="_blank" rel="noopener noreferrer">github.com/johbry17</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="container footer-bottom-inner">
+    <span class="footer-motto">Independent by nature. Analytical by profession. Glorious by aspiration.</span>
+    <span class="footer-copy">&copy; 2026 Glorious Morning Consulting</span>
+    <span class="footer-afternoons">Consultations available in the afternoon, by appointment.</span>
+  </div></div>
+</footer>
+
+<script src="../js/curious.js"></script>
+</body>
+</html>

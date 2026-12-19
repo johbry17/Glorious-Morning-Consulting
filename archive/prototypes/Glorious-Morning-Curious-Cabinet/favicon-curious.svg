@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" width="64" height="80" role="img" aria-label="Glorious Morning Consulting — bird on globe on books">
+  <title>Glorious Morning Consulting</title>
+
+  <!-- Bird tail (extends leftward) -->
+  <path d="M31 25.5 L23 30 L28.5 23.5 Z" fill="#0F2436"/>
+
+  <!-- Bird body -->
+  <ellipse cx="36" cy="24.5" rx="6" ry="3.3" fill="#FAF7F2" stroke="#0F2436" stroke-width="0.9" transform="rotate(-10 36 24.5)"/>
+
+  <!-- Gold breast patch -->
+  <ellipse cx="38.5" cy="26.5" rx="2.5" ry="2" fill="#B8882A" transform="rotate(-10 38.5 26.5)"/>
+
+  <!-- Wing suggestion line -->
+  <path d="M35 21.5 Q38.5 20.5 41.5 22.5" fill="none" stroke="#0F2436" stroke-width="0.6" stroke-linecap="round"/>
+
+  <!-- Bird head -->
+  <circle cx="42" cy="21" r="3.3" fill="#FAF7F2" stroke="#0F2436" stroke-width="0.9"/>
+
+  <!-- Crest feathers -->
+  <path d="M41.5 18 Q43 14 44.5 18" fill="none" stroke="#0F2436" stroke-width="0.9" stroke-linecap="round"/>
+
+  <!-- Eye -->
+  <circle cx="43.5" cy="20" r="0.72" fill="#0F2436"/>
+
+  <!-- Beak -->
+  <path d="M45.3 20.5 L49 21 L45.3 22.5 Z" fill="#B8882A" stroke="#0F2436" stroke-width="0.3"/>
+
+  <!-- Legs -->
+  <line x1="34" y1="27.5" x2="33" y2="32" stroke="#0F2436" stroke-width="0.75"/>
+  <line x1="37.5" y1="28" x2="36.5" y2="32" stroke="#0F2436" stroke-width="0.75"/>
+
+  <!-- Feet -->
+  <line x1="33" y1="32" x2="30.5" y2="33" stroke="#0F2436" stroke-width="0.6"/>
+  <line x1="33" y1="32" x2="34.5" y2="33" stroke="#0F2436" stroke-width="0.6"/>
+  <line x1="36.5" y1="32" x2="34" y2="33" stroke="#0F2436" stroke-width="0.6"/>
+  <line x1="36.5" y1="32" x2="38" y2="33" stroke="#0F2436" stroke-width="0.6"/>
+
+  <!-- Globe -->
+  <circle cx="32" cy="47" r="15" fill="#FAF7F2" stroke="#0F2436" stroke-width="1.2"/>
+
+  <!-- Equator -->
+  <line x1="17" y1="47" x2="47" y2="47" stroke="#0F2436" stroke-width="0.6"/>
+
+  <!-- Upper latitude arc -->
+  <path d="M 20 40 Q 32 37 44 40" fill="none" stroke="#0F2436" stroke-width="0.5"/>
+
+  <!-- Lower latitude arc -->
+  <path d="M 20 54 Q 32 57 44 54" fill="none" stroke="#0F2436" stroke-width="0.5"/>
+
+  <!-- Central meridian -->
+  <line x1="32" y1="32" x2="32" y2="62" stroke="#0F2436" stroke-width="0.6"/>
+
+  <!-- Curved meridian -->
+  <ellipse cx="32" cy="47" rx="9" ry="15" fill="none" stroke="#0F2436" stroke-width="0.5"/>
+
+  <!-- Book 1 (top) -->
+  <rect x="12" y="64" width="40" height="5" fill="#F5F0E6" stroke="#0F2436" stroke-width="0.8" rx="0.5"/>
+  <line x1="17" y1="64" x2="17" y2="69" stroke="#0F2436" stroke-width="0.5"/>
+  <line x1="38" y1="64" x2="38" y2="69" stroke="#0F2436" stroke-width="0.5"/>
+
+  <!-- Book 2 (bottom, wider) -->
+  <rect x="9" y="69" width="46" height="5.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="0.8" rx="0.5"/>
+  <line x1="14" y1="69" x2="14" y2="74.5" stroke="#0F2436" stroke-width="0.5"/>
+  <line x1="30" y1="69" x2="30" y2="74.5" stroke="#0F2436" stroke-width="0.5"/>
+  <line x1="45" y1="69" x2="45" y2="74.5" stroke="#0F2436" stroke-width="0.5"/>
+</svg>

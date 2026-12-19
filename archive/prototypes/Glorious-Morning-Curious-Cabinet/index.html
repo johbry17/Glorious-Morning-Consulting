@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glorious Morning Consulting — Data Analysis, Research &amp; Visualization</title>
+  <meta name="description" content="Independent data analysis, research, and visualization — grounded in rigorous method and genuine knowledge of the subject. Making the complicated legible.">
+  <meta name="theme-color" content="#1A1510">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Glorious Morning Consulting">
+  <meta property="og:description" content="Independent data analysis, research, and visualization. Making the complicated legible.">
+  <meta property="og:image" content="resources/images/globe-songbirds.png">
+  <link rel="icon" type="image/svg+xml" href="favicon-curious.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300;1,8..60,400&family=Inter:wght@400;500;600&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/curious.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- Editorial Masthead -->
+<div class="site-masthead" aria-label="Glorious Morning Consulting">
+  <div class="masthead-rule-top" aria-hidden="true"></div>
+  <div class="container masthead-inner">
+    <a href="index.html" class="masthead-brand" aria-label="Glorious Morning Consulting — Home">
+      <svg class="masthead-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none" aria-hidden="true">
+        <path d="M38,10 Q44,8 46,12 Q48,15 45,18 Q42,20 38,19 Q34,18 33,14 Q33,11 38,10 Z" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.2"/>
+        <path d="M38,13 Q42,12 44,15" fill="none" stroke="#0F2436" stroke-width="0.8"/>
+        <path d="M33,15 Q30,16 29,19 Q31,18 33,17" fill="#F5F0E6" stroke="#0F2436" stroke-width="1"/>
+        <path d="M46,12 L50,12 L46,14 Z" fill="#0F2436"/>
+        <circle cx="44" cy="11" r="1" fill="#0F2436"/>
+        <path d="M37,14 Q40,16 42,18 Q39,19 36,18 Q35,16 37,14 Z" fill="#B8882A" opacity="0.85"/>
+        <line x1="37" y1="19" x2="37" y2="22" stroke="#0F2436" stroke-width="1" stroke-linecap="round"/>
+        <line x1="41" y1="19" x2="41" y2="22" stroke="#0F2436" stroke-width="1" stroke-linecap="round"/>
+        <line x1="35" y1="22" x2="39" y2="22" stroke="#0F2436" stroke-width="0.8"/>
+        <line x1="39" y1="22" x2="43" y2="22" stroke="#0F2436" stroke-width="0.8"/>
+        <circle cx="30" cy="38" r="17" stroke="#0F2436" stroke-width="2"/>
+        <line x1="13" y1="38" x2="47" y2="38" stroke="#0F2436" stroke-width="1" opacity="0.6"/>
+        <line x1="30" y1="21" x2="30" y2="55" stroke="#0F2436" stroke-width="1" opacity="0.6"/>
+        <path d="M30,21 Q18,38 30,55" fill="none" stroke="#0F2436" stroke-width="0.9" opacity="0.5"/>
+        <path d="M30,21 Q42,38 30,55" fill="none" stroke="#0F2436" stroke-width="0.9" opacity="0.5"/>
+        <path d="M15,31 Q30,27 45,31" fill="none" stroke="#0F2436" stroke-width="0.8" opacity="0.45"/>
+        <path d="M15,45 Q30,49 45,45" fill="none" stroke="#0F2436" stroke-width="0.8" opacity="0.45"/>
+        <line x1="30" y1="55" x2="30" y2="59" stroke="#0F2436" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="24" y1="59" x2="36" y2="59" stroke="#0F2436" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="14" y="61" width="32" height="5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+        <line x1="17" y1="61" x2="17" y2="66" stroke="#0F2436" stroke-width="0.8"/>
+        <rect x="10" y="67" width="40" height="5.5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+        <line x1="10" y1="69.5" x2="50" y2="69.5" stroke="#B8882A" stroke-width="0.7" opacity="0.75"/>
+        <line x1="13" y1="67" x2="13" y2="72.5" stroke="#0F2436" stroke-width="0.8"/>
+        <rect x="6" y="73.5" width="52" height="6" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+        <line x1="10" y1="73.5" x2="10" y2="79.5" stroke="#0F2436" stroke-width="0.8"/>
+      </svg>
+      <div class="masthead-titles">
+        <span class="masthead-name">GLORIOUS MORNING</span>
+        <span class="masthead-name">CONSULTING</span>
+      </div>
+    </a>
+    <p class="masthead-sub">Independent Research · Data Analysis · Visualization</p>
+    <nav class="masthead-nav" aria-label="Primary navigation">
+      <a href="investigations.html">Investigations</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="services.html">Services</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="about.html">About</a>
+      <span class="sep" aria-hidden="true">·</span>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <div class="masthead-rule-bottom" aria-hidden="true"></div>
+</div>
+
+<!-- Slim sticky nav (activates on scroll) -->
+<nav class="site-nav" aria-label="Site navigation">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-mark-link" aria-label="Glorious Morning Consulting — Home">
+      <svg class="nav-mark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none" aria-hidden="true">
+        <path d="M38,10 Q44,8 46,12 Q48,15 45,18 Q42,20 38,19 Q34,18 33,14 Q33,11 38,10 Z" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.2"/>
+        <path d="M37,14 Q40,16 42,18 Q39,19 36,18 Q35,16 37,14 Z" fill="#B8882A" opacity="0.85"/>
+        <circle cx="30" cy="38" r="17" stroke="#0F2436" stroke-width="2"/>
+        <line x1="13" y1="38" x2="47" y2="38" stroke="#0F2436" stroke-width="1" opacity="0.6"/>
+        <line x1="30" y1="21" x2="30" y2="55" stroke="#0F2436" stroke-width="1" opacity="0.6"/>
+        <rect x="14" y="61" width="32" height="5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+        <rect x="10" y="67" width="40" height="5.5" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+        <line x1="10" y1="69.5" x2="50" y2="69.5" stroke="#B8882A" stroke-width="0.7" opacity="0.75"/>
+        <rect x="6" y="73.5" width="52" height="6" rx="0.5" fill="#F5F0E6" stroke="#0F2436" stroke-width="1.5"/>
+      </svg>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="investigations.html">Investigations</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="container">
+      <div class="hero-grid">
+
+        <div class="hero-text">
+          <div class="hero-rule" aria-hidden="true"></div>
+          <span class="hero-label">An independent research practice</span>
+          <h2 id="hero-heading">Making the<br>Complicated<br>Legible</h2>
+          <p class="lead" style="margin-top: 1.25rem;">Data analysis, research, and visualization for organizations that need to understand a complicated world — not just see more of it.</p>
+          <div class="hero-rule-bottom" aria-hidden="true"></div>
+          <div class="btn-group">
+            <a href="investigations.html" class="arrow-link">Explore investigations →</a>
+            <a href="about.html" class="arrow-link" style="color: var(--stone);">About the practice →</a>
+          </div>
+        </div>
+
+        <div class="hero-plate" aria-hidden="true">
+          <div class="plate-frame">
+            <div class="plate-border">
+              <img src="resources/images/globe-songbirds.png"
+                   alt="Engraved illustration of an antique globe on stacked books with two songbirds perched on the stack">
+            </div>
+            <span class="plate-caption">Glorious Morning Consulting · Washington, D.C.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Ornament band -->
+  <div class="ornament-band ornament-band--parchment section--parchment" aria-hidden="true">
+    <span class="ornament-star">✦</span>
+  </div>
+
+  <!-- Services -->
+  <section class="section section--parchment" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">What I Do</span>
+        <h2 id="services-heading">Three modes of analytical work</h2>
+        <p class="lead">Every engagement begins with understanding the question. The scope and deliverables follow from there.</p>
+      </div>
+
+      <dl class="service-defs">
+        <div class="service-def">
+          <dt class="service-num" aria-hidden="true">I.</dt>
+          <dd class="service-body">
+            <h3>Data Analysis &amp; Visualization</h3>
+            <p>Turning complex datasets into findings that can be understood and acted on. Exploratory analysis, statistical methods, geospatial computation, and interactive communication designed for the people who need to use it.</p>
+            <a href="services.html#data-analysis" class="arrow-link">Learn more →</a>
+          </dd>
+        </div>
+
+        <div class="service-def">
+          <dt class="service-num" aria-hidden="true">II.</dt>
+          <dd class="service-body">
+            <h3>Research &amp; Evidence Synthesis</h3>
+            <p>Assembling and evaluating what is known about a question — identifying what the evidence shows, what it cannot show, and what it means in the context that matters to your organization.</p>
+            <a href="services.html#research" class="arrow-link">Learn more →</a>
+          </dd>
+        </div>
+
+        <div class="service-def">
+          <dt class="service-num" aria-hidden="true">III.</dt>
+          <dd class="service-body">
+            <h3>Geospatial &amp; Place-Based Analysis</h3>
+            <p>Connecting data to geography through GIS, spatial analysis, and cartographic work. For questions where place, distribution, and geographic context are part of the answer, not just the backdrop.</p>
+            <a href="services.html#geospatial" class="arrow-link">Learn more →</a>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Ornament band -->
+  <div class="ornament-band ornament-band--paper section--paper" aria-hidden="true">
+    <span class="ornament-star">✦</span>
+  </div>
+
+  <!-- Investigations -->
+  <section class="section section--paper" aria-labelledby="inv-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Selected Investigations</span>
+        <h2 id="inv-heading">Independent analytical work</h2>
+        <p class="lead">Research projects undertaken to investigate real questions. Each begins with a question worth asking.</p>
+      </div>
+
+      <div class="cabinet-cards">
+
+        <!-- Floodlines -->
+        <article class="cabinet-card">
+          <div class="cabinet-thumb">
+            <img src="resources/thumbnails/floodlines-thumb.webp"
+                 alt="Quadrant choropleth map showing Vermont towns classified by flood risk and FEMA funding alignment"
+                 width="720" height="405" loading="lazy">
+            <div class="cabinet-thumb-overlay">
+              <a href="investigations/floodlines.html" class="thumb-link">View Case Study</a>
+            </div>
+          </div>
+          <div class="cabinet-body">
+            <div class="specimen-labels">
+              <span class="specimen-label">Geospatial</span>
+              <span class="specimen-label">Environmental Policy</span>
+              <span class="specimen-label">Climate Risk</span>
+            </div>
+            <span class="cabinet-dateline">BURLINGTON, VERMONT · 2026</span>
+            <h3>Floodlines</h3>
+            <span class="cabinet-sub">Risk is not equally distributed. Neither is the money to address it.</span>
+            <p>An index-based spatial analysis of flood risk, social vulnerability, and FEMA hazard-mitigation funding across Vermont's 250+ towns. More than half have never received federal mitigation assistance.</p>
+            <div class="cabinet-footer">
+              <a href="investigations/floodlines.html">Case study →</a>
+              <a href="https://johbry17.github.io/Floodlines/" target="_blank" rel="noopener noreferrer">Live dashboard ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Capital Crashpad -->
+        <article class="cabinet-card">
+          <div class="cabinet-thumb">
+            <img src="resources/thumbnails/capital-crashpad-thumb.webp"
+                 alt="Line chart showing Washington DC Airbnb active listing counts dropping sharply in Q2 2024"
+                 width="720" height="405" loading="lazy">
+            <div class="cabinet-thumb-overlay">
+              <a href="investigations/capital-crashpad.html" class="thumb-link">View Case Study</a>
+            </div>
+          </div>
+          <div class="cabinet-body">
+            <div class="specimen-labels">
+              <span class="specimen-label">Market Analysis</span>
+              <span class="specimen-label">Housing Policy</span>
+              <span class="specimen-label">Urban Systems</span>
+            </div>
+            <span class="cabinet-dateline">WASHINGTON, D.C. · 2024</span>
+            <h3>Capital Crashpad</h3>
+            <span class="cabinet-sub">What followed was not a gradual cooling but a visible structural break.</span>
+            <p>When 1,800 Airbnb listings vanished in a single quarter, the evidence pointed to Airbnb's own platform verification — not the city's short-term rental law. An investigation of market structure and platform governance.</p>
+            <div class="cabinet-footer">
+              <a href="investigations/capital-crashpad.html">Case study →</a>
+              <a href="https://johbry17.github.io/Capital-Crashpad/" target="_blank" rel="noopener noreferrer">Live dashboard ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Trade Winds -->
+        <article class="cabinet-card">
+          <div class="cabinet-thumb">
+            <img src="resources/thumbnails/trade-winds-thumb.webp"
+                 alt="Indexed line charts comparing USVI tourism recovery indicators through 2024"
+                 width="720" height="405" loading="lazy">
+            <div class="cabinet-thumb-overlay">
+              <a href="https://johbry17.github.io/Trade-Winds-and-Headwinds/" class="thumb-link" target="_blank" rel="noopener noreferrer">View Investigation ↗</a>
+            </div>
+          </div>
+          <div class="cabinet-body">
+            <div class="specimen-labels">
+              <span class="specimen-label">Tourism Economics</span>
+              <span class="specimen-label">Economic Recovery</span>
+              <span class="specimen-label">Caribbean</span>
+            </div>
+            <span class="cabinet-dateline">ST. THOMAS, U.S. VIRGIN ISLANDS · 2024</span>
+            <h3>Trade Winds &amp; Headwinds</h3>
+            <span class="cabinet-sub">Air arrivals came back. The tourism economy did not — not entirely.</span>
+            <p>Twenty-five years of data examining what a visitor economy looks like after two disasters. 97% of visitors returned. 82% of hotel rooms. 75% of real visitor spending.</p>
+            <div class="cabinet-footer">
+              <a href="https://johbry17.github.io/Trade-Winds-and-Headwinds/" target="_blank" rel="noopener noreferrer">Full investigation ↗</a>
+              <a href="investigations.html">All investigations →</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-md);">
+        <a href="investigations.html" class="arrow-link">View all investigations →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ornament band -->
+  <div class="ornament-band ornament-band--paper section--navy" style="background-color: var(--navy);" aria-hidden="true">
+    <span class="ornament-star">✦</span>
+  </div>
+
+  <!-- About teaser -->
+  <section class="about-teaser section--navy section" aria-labelledby="about-teaser-heading">
+    <div class="container">
+      <div class="about-teaser-grid">
+
+        <div class="about-teaser-text">
+          <span class="eyebrow">The Practice</span>
+          <h2 id="about-teaser-heading">Analysis grounded in something</h2>
+          <p>Before I had a Python environment, I had two master's degrees, fieldwork on the Osa Peninsula, and several years behind a bar in the Caribbean. That combination turns out to be useful.</p>
+          <p>I came to data analysis by way of international development, environmental policy, natural resource management, sustainable tourism, and hospitality. The route was not a detour. It is why I approach a dataset with real curiosity about what it means — not just what it shows.</p>
+          <a href="about.html" class="arrow-link arrow-link--gold" style="display: inline-flex; margin-top: 1.25rem;">About Bryan Johns →</a>
+        </div>
+
+        <div class="about-quote-col">
+          <blockquote class="pull-quote">
+            "I read data like a scientist and a room like a bartender."
+          </blockquote>
+          <span class="dateline-mono" style="color: rgba(245,240,230,0.35); text-align: center; display: block; margin-top: 1rem;">Data · Research · Visualization</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Ornament band -->
+  <div class="ornament-band ornament-band--parchment section--parchment" aria-hidden="true">
+    <span class="ornament-star">✦</span>
+  </div>
+
+  <!-- CTA -->
+  <section class="cta-section" aria-labelledby="cta-heading">
+    <div class="container">
+      <span class="eyebrow">Begin an Inquiry</span>
+      <h2 id="cta-heading">Have a question worth investigating?</h2>
+      <p class="lead">Describe what you are trying to understand and what you would need the findings to do. That is where we start.</p>
+      <a href="contact.html" class="btn btn-primary" style="margin-top: 0.5rem;">Get in Touch</a>
+      <span class="cta-afternoons">Afternoons, by appointment. All inquiries receive due consideration.</span>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer" aria-label="Site footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <svg class="footer-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80" fill="none" aria-hidden="true">
+        <path d="M38,10 Q44,8 46,12 Q48,15 45,18 Q42,20 38,19 Q34,18 33,14 Q33,11 38,10 Z" fill="rgba(245,240,230,0.5)" stroke="rgba(245,240,230,0.6)" stroke-width="1.2"/>
+        <path d="M37,14 Q40,16 42,18 Q39,19 36,18 Q35,16 37,14 Z" fill="#B8882A" opacity="0.7"/>
+        <circle cx="30" cy="38" r="17" stroke="rgba(245,240,230,0.5)" stroke-width="2"/>
+        <line x1="13" y1="38" x2="47" y2="38" stroke="rgba(245,240,230,0.35)" stroke-width="1"/>
+        <line x1="30" y1="21" x2="30" y2="55" stroke="rgba(245,240,230,0.35)" stroke-width="1"/>
+        <rect x="14" y="61" width="32" height="5" rx="0.5" fill="none" stroke="rgba(245,240,230,0.5)" stroke-width="1.5"/>
+        <rect x="10" y="67" width="40" height="5.5" rx="0.5" fill="none" stroke="rgba(245,240,230,0.5)" stroke-width="1.5"/>
+        <line x1="10" y1="69.5" x2="50" y2="69.5" stroke="#B8882A" stroke-width="0.7" opacity="0.6"/>
+        <rect x="6" y="73.5" width="52" height="6" rx="0.5" fill="none" stroke="rgba(245,240,230,0.5)" stroke-width="1.5"/>
+      </svg>
+      <p class="footer-brand-name">Glorious Morning Consulting</p>
+      <p class="footer-brand-tagline">Data · Research · Visualization</p>
+      <p class="footer-brand-desc">Independent analytical practice, Washington, D.C.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <h4 class="footer-heading">Navigate</h4>
+      <ul role="list">
+        <li><a href="investigations.html">Investigations</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="footer-contact">
+      <h4 class="footer-heading">Contact</h4>
+      <ul role="list">
+        <li><a href="mailto:bryan.johns@informedwanderer.com">bryan.johns@informedwanderer.com</a></li>
+        <li><a href="https://informedwanderer.com" target="_blank" rel="noopener noreferrer">informedwanderer.com</a></li>
+        <li><a href="https://github.com/johbry17" target="_blank" rel="noopener noreferrer">github.com/johbry17</a></li>
+        <li><a href="https://linkedin.com/in/b-johns" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <span class="footer-motto">Independent by nature. Analytical by profession. Glorious by aspiration.</span>
+      <span class="footer-copy">&copy; 2026 Glorious Morning Consulting</span>
+      <span class="footer-afternoons">Consultations available in the afternoon, by appointment.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/curious.js"></script>
+</body>
+</html>

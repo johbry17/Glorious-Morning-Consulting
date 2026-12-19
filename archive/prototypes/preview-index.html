@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glorious Morning Consulting — Site Preview</title>
+  <style>
+    :root {
+      --ink: #1A1510; --gold: #B8882A; --parchment: #F5F0E6; --cream: #EAE4D4;
+      --paper: #FAF7F2; --rule: #C8BC9E; --navy: #0F2436; --stone: #7A7060;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Georgia', serif; background: var(--paper); color: var(--ink); line-height: 1.65; }
+    .container { max-width: 1100px; margin-inline: auto; padding: 3rem clamp(1rem,4vw,2.5rem); }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); font-style: italic; color: var(--navy); margin-bottom: 0.5rem; }
+    h2 { font-size: 1.3rem; color: var(--navy); margin-bottom: 0.4rem; font-weight: 600; }
+    .sub { font-family: monospace; font-size: 0.72rem; letter-spacing: 0.1em; color: var(--stone); text-transform: uppercase; display: block; margin-bottom: 2rem; }
+    .intro p { max-width: 680px; color: var(--stone); margin-bottom: 1rem; font-size: 0.95rem; }
+    hr { border: none; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+    .site-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-bottom: 3rem; }
+    .site-card { background: var(--parchment); border: 1px solid var(--rule); padding: 2rem; }
+    .site-card h2 { font-size: 1.5rem; margin-bottom: 0.4rem; }
+    .site-card .tagline { font-style: italic; font-size: 0.95rem; color: var(--stone); display: block; margin-bottom: 1rem; }
+    .site-card p { font-size: 0.9rem; color: var(--stone); margin-bottom: 1.25rem; }
+    .page-list { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; }
+    .page-list li a { font-family: monospace; font-size: 0.82rem; color: var(--navy); text-decoration: none; padding: 0.3rem 0.5rem; display: block; border-left: 2px solid transparent; transition: border-color 0.15s, color 0.15s; }
+    .page-list li a:hover { border-left-color: var(--gold); color: var(--gold); }
+    .open-btn { display: inline-block; margin-top: 1.25rem; padding: 0.6rem 1.4rem; background: var(--navy); color: var(--parchment); font-family: monospace; font-size: 0.82rem; text-decoration: none; }
+    .open-btn:hover { opacity: 0.85; }
+    .label-new { font-family: monospace; font-size: 0.65rem; background: var(--gold); color: var(--navy); padding: 0.1rem 0.5rem; margin-left: 0.5rem; }
+    .diff-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    .diff-table th { text-align: left; padding: 0.5rem 1rem; font-family: monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--stone); border-bottom: 1px solid var(--rule); }
+    .diff-table td { padding: 0.6rem 1rem; border-bottom: 1px solid rgba(200,188,158,0.4); vertical-align: top; font-size: 0.85rem; }
+    .diff-table tr:last-child td { border-bottom: none; }
+    @media (max-width: 768px) { .site-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Glorious Morning Consulting</h1>
+    <span class="sub">Site Preview · December 2026</span>
+
+    <div class="intro">
+      <p>Two complete website directions for Glorious Morning Consulting. Both use the same brand, same investigations, and same five-page architecture. The differences are in visual composition, design character, and editorial approach.</p>
+      <p>Open each site in a browser to compare them. Both are fully responsive and work directly from the file system or a local server.</p>
+    </div>
+
+    <hr>
+
+    <div class="site-grid">
+
+      <!-- First Light -->
+      <div class="site-card">
+        <h2>First Light</h2>
+        <span class="tagline">"Better questions. Clearer views."</span>
+        <p>Warm, contemporary editorial. Cormorant Garamond + Source Serif 4. Light parchment palette. Sunburst illustration in a circular medallion. Slim sticky navigation. The most commercially accessible direction.</p>
+        <ul class="page-list">
+          <li><a href="./Glorious-Morning-Next/index.html">Homepage</a></li>
+          <li><a href="./Glorious-Morning-Next/investigations.html">Investigations</a></li>
+          <li><a href="./Glorious-Morning-Next/services.html">Services</a></li>
+          <li><a href="./Glorious-Morning-Next/about.html">About</a></li>
+          <li><a href="./Glorious-Morning-Next/contact.html">Contact</a></li>
+          <li><a href="./Glorious-Morning-Next/investigations/trade-winds-and-headwinds.html">↳ Trade Winds case study</a></li>
+          <li><a href="./Glorious-Morning-Next/investigations/tico-nomics.html">↳ Tico-nomics case study</a></li>
+        </ul>
+        <a href="./Glorious-Morning-Next/index.html" class="open-btn">Open First Light →</a>
+      </div>
+
+      <!-- Curious Cabinet -->
+      <div class="site-card">
+        <h2>The Curious Cabinet <span class="label-new">New</span></h2>
+        <span class="tagline">"Making the Complicated Legible."</span>
+        <p>More expressive, editorial, distinctive. Same font stack but used at larger, more dramatic scale. Editorial masthead. Songbirds illustration as a plate (not in a circle). Double-rule ornament bands. Specimen labels. Cabinet-style project cards. Full Floodlines and Capital Crashpad case studies.</p>
+        <ul class="page-list">
+          <li><a href="./Glorious-Morning-Curious-Cabinet/index.html">Homepage</a></li>
+          <li><a href="./Glorious-Morning-Curious-Cabinet/investigations.html">Investigations</a></li>
+          <li><a href="./Glorious-Morning-Curious-Cabinet/services.html">Services</a></li>
+          <li><a href="./Glorious-Morning-Curious-Cabinet/about.html">About</a></li>
+          <li><a href="./Glorious-Morning-Curious-Cabinet/contact.html">Contact</a></li>
+          <li><a href="./Glorious-Morning-Curious-Cabinet/investigations/floodlines.html">↳ Floodlines case study</a></li>
+          <li><a href="./Glorious-Morning-Curious-Cabinet/investigations/capital-crashpad.html">↳ Capital Crashpad case study</a></li>
+        </ul>
+        <a href="./Glorious-Morning-Curious-Cabinet/index.html" class="open-btn">Open Curious Cabinet →</a>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <h2 style="margin-bottom: 1.25rem;">Key differences</h2>
+    <table class="diff-table">
+      <thead>
+        <tr><th>Element</th><th>First Light</th><th>Curious Cabinet</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Navigation</td><td>Slim sticky top nav with logo + wordmark</td><td>Editorial masthead header + compact sticky nav</td></tr>
+        <tr><td>Hero visual</td><td>Sunburst illustration in circular medallion</td><td>Songbirds illustration as a plate (rectangular)</td></tr>
+        <tr><td>Typography scale</td><td>Standard editorial (h1 ~3.75rem)</td><td>More dramatic (h1 ~5rem, more italic)</td></tr>
+        <tr><td>Section dividers</td><td>Thin ornamental rule (✦)</td><td>Double-rule ornamental bands</td></tr>
+        <tr><td>Project tags</td><td>Rounded pill tags</td><td>Rectangular specimen labels (DM Mono)</td></tr>
+        <tr><td>Services layout</td><td>Numbered cards with gold top border</td><td>Roman-numeral definition list</td></tr>
+        <tr><td>Project cards</td><td>White, gold top border</td><td>Fine border all around, overlay on hover</td></tr>
+        <tr><td>Case studies</td><td>Trade Winds &amp; Headwinds, Tico-nomics</td><td>Floodlines, Capital Crashpad (dashboard-led)</td></tr>
+        <tr><td>About page</td><td>Standard professional biography</td><td>More personal; creative work sidebar</td></tr>
+        <tr><td>Brand mark</td><td>Globe + books + sun rays (SVG)</td><td>Bird + globe + books (SVG)</td></tr>
+        <tr><td>Tagline</td><td>"Better questions. Clearer views."</td><td>"Making the Complicated Legible."</td></tr>
+      </tbody>
+    </table>
+
+    <hr>
+
+    <div style="font-size: 0.85rem; color: var(--stone); line-height: 1.6;">
+      <p><strong>Documents:</strong></p>
+      <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.3rem; margin-top: 0.5rem;">
+        <li><a href="../DESIGN-STRATEGY.md" style="color: var(--navy);">DESIGN-STRATEGY.md</a> — Initial brand strategy (Phase I)</li>
+        <li><a href="../DESIGN-STRATEGY-CURIOUS-CABINET.md" style="color: var(--navy);">DESIGN-STRATEGY-CURIOUS-CABINET.md</a> — Curious Cabinet design decisions</li>
+        <li><a href="../RESEARCH-AND-POSITIONING.md" style="color: var(--navy);">RESEARCH-AND-POSITIONING.md</a> — Initial positioning</li>
+        <li><a href="../RESEARCH-AND-POSITIONING-REVISED.md" style="color: var(--navy);">RESEARCH-AND-POSITIONING-REVISED.md</a> — Revised positioning after full project review</li>
+        <li><a href="../IMPLEMENTATION-NOTES.md" style="color: var(--navy);">IMPLEMENTATION-NOTES.md</a> — First Light implementation notes</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
